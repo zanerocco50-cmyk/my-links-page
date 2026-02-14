@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7Uyayi_z7d7g3A3Ridpv3AiV9ctwikNXRZw&s') center/cover no-repeat fixed;
+            padding: 20px;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(3px);
+        }
+
+        .container {
+            position: relative;
+            z-index: 1;
+            max-width: 480px;
+            width: 100%;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-image {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 4px solid rgba(255, 255, 255, 0.9);
+            margin-bottom: 20px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .profile-name {
+            color: white;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .profile-bio {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 16px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-item {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            border: 2px solid transparent;
+        }
+
+        .link-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+            background: rgba(255, 255, 255, 1);
+            border-color: rgba(100, 100, 100, 0.2);
+        }
+
+        .link-item:active {
+            transform: translateY(-2px);
+        }
+
+        .link-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 12px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .link-content {
+            flex: 1;
+        }
+
+        .link-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 2px;
+        }
+
+        .link-description {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .link-arrow {
+            color: #999;
+            font-size: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .link-item:hover .link-arrow {
+            transform: translateX(5px);
+            color: #555;
+        }
+
+        @media (max-width: 500px) {
+            .profile-name {
+                font-size: 24px;
+            }
+
+            .link-item {
+                padding: 16px 20px;
+            }
+
+            .link-icon {
+                width: 42px;
+                height: 42px;
+            }
+
+            .link-title {
+                font-size: 16px;
+            }
+        }
+
+        /* Smooth scrolling for mobile */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Profile Section (Optional - you can customize or remove) -->
+        <div class="profile-section">
+            <div class="profile-name">Kylie Dickson</div>
+            <div class="profile-bio">Connect with me</div>
+        </div>
+
+        <!-- Links -->
+        <div class="links-container">
+            <!-- YouTube Link -->
+            <a href="https://youtube.com/@kylie_dickson?si=nFKbJBUx6iAIVCE0" class="link-item" target="_blank" rel="noopener noreferrer">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxZYY2AIAedQFVaPuihmQqipxOijVXLCIJtA&s" alt="YouTube" class="link-icon">
+                <div class="link-content">
+                    <div class="link-title">YouTube</div>
+                    <div class="link-description">Watch my latest videos</div>
+                </div>
+                <span class="link-arrow">→</span>
+            </a>
+
+            <!-- Facebook Link -->
+            <a href="https://web.facebook.com/dcckyliedicksonofficial" class="link-item" target="_blank" rel="noopener noreferrer">
+                <img src="https://static.vecteezy.com/system/resources/previews/018/930/698/non_2x/facebook-logo-facebook-icon-transparent-free-png.png" alt="Facebook" class="link-icon">
+                <div class="link-content">
+                    <div class="link-title">Facebook</div>
+                    <div class="link-description">Follow my official page</div>
+                </div>
+                <span class="link-arrow">→</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
